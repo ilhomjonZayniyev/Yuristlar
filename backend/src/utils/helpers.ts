@@ -26,7 +26,7 @@ export const sendSuccess = <T>(
 export const sendError = (
   res: Response,
   message: string,
-  status = HTTP_STATUS.INTERNAL_SERVER_ERROR,
+  status: number = HTTP_STATUS.INTERNAL_SERVER_ERROR,
   error?: string,
 ) => {
   res.status(status).json({

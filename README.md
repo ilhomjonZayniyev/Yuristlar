@@ -145,6 +145,25 @@ GET    /api/admin/logs         # Admin loglar
 GET    /api/admin/user-stats   # Foydalanuvchi statistikasi
 ```
 
+### AI (Gemini)
+```
+POST   /api/ai/ask              # Yuridik savollarga javob
+POST   /api/ai/analyze          # Hujjat tahlili
+POST   /api/ai/contract-suggestion # Kontrak taklifi
+POST   /api/ai/chat             # AI chat suhbati
+```
+
+## 🤖 Gemini AI Features
+
+- **Legal Questions**: Yuridik savollarga AI javoblar
+- **Document Analysis**: Hujjatlarni tahlil qilish
+- **Contract Suggestions**: Kontrak shablonlari va takliflar
+- **AI Chat**: Real-time suhbat
+
+API Key setup:
+1. [Google AI Studio](https://aistudio.google.com/apikey) dan API key oling
+2. `.env` faylida set qiling: `GEMINI_API_KEY=your-key`
+
 ## 🔒 Authentication
 
 JWT (JSON Web Token) bilan himoya qilingan:

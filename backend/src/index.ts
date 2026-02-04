@@ -11,6 +11,7 @@ import chatRoutes from "./routes/chat";
 import paymentsRoutes from "./routes/payments";
 import profileRoutes from "./routes/profile";
 import adminRoutes from "./routes/admin";
+import aiRoutes from "./routes/ai";
 import { authMiddleware } from "./middleware/auth";
 import { errorHandler } from "./middleware/validation";
 import { logger } from "./utils/logger";
@@ -42,6 +43,7 @@ app.use("/api/reviews", authMiddleware, reviewsRoutes);
 app.use("/api/chat", authMiddleware, chatRoutes);
 app.use("/api/payments", paymentsRoutes);
 app.use("/api/admin", authMiddleware, adminRoutes);
+app.use("/api/ai", aiRoutes);
 
 // Health check
 app.get("/api/health", (req: Request, res: Response) => {
